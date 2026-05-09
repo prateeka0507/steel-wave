@@ -1,0 +1,21 @@
+{
+  "name": "Steel Wave — Engineered Steel Solutions",
+  "short_name": "Steel Wave",
+  "description": "Authorized Tekla training and structural steel detailing in Trichy, Tamil Nadu.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f8fc",
+  "theme_color": "#0a4dff",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
